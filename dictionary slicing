@@ -1,0 +1,11 @@
+#Dictionary of students marks
+
+student_marks = {'shubham':60,'tanu':57,'sushant':47,'vedant':58}
+
+name = input("Enter the student's name: ")
+marks = student_marks.get(name)
+
+if marks is not None:
+    print(f"{name} has scored {marks} marks.")
+else:
+    print(f"Student named '{name}' not found in the records.")
